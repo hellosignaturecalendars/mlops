@@ -8,3 +8,7 @@ based on weekly study hours, class attendance, and previous exam scores.
 `Attendance_Percentage`, `Previous_Exam_Sco
 - Total Records: 10 students
 - Missing Values: None (clean CSV)
+
+
+
+Sanskar Mali
