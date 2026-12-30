@@ -1,19 +1,22 @@
-# Student Performance Prediction (ML Ops Practical)
+# Student Performance Prediction (MLOps Practical)
 
 ## Project Overview
-This project focuses on building a Machine Learning pipeline to predict students' final examination scores based on their study habits, attendance, and previous academic performance.
+This project focuses on developing a Machine Learning model to predict students' final examination scores based on their study habits, attendance, and previous academic performance.
+
+The project also demonstrates the basic MLOps workflow, including version control and project management using Git and GitHub.
 
 ## Project Goals
-- Develop a Machine Learning model to predict students' final exam scores.
+- Develop a Machine Learning model to predict students' final examination scores.
 - Analyze the relationship between study hours, attendance, and academic performance.
 - Understand the basic MLOps workflow using Git and GitHub.
-- Maintain project files and track changes using Version Control System (VCS).
+- Track project changes and maintain files using a Version Control System (VCS).
+- Learn repository management, branching, and collaboration using GitHub.
 
 ## Dataset Overview
 
 - **File Name:** `dataset.csv`
 - **Total Records:** 10 students
-- **Total Features:** 4 input features
+- **Input Features:** 3
 - **Target Variable:** `Final_Exam_Score`
 - **Missing Values:** None (Clean Dataset)
 
@@ -30,19 +33,6 @@ This project focuses on building a Machine Learning pipeline to predict students
 ## Tools and Technologies
 - Python
 - Machine Learning
+- Pandas
+- Scikit-learn
 - Git
-- GitHub
-- CSV Dataset
-
-## Version Control and Collaboration
-
-This project uses Git and GitHub for:
-- Repository management.
-- Tracking changes in project files.
-- Creating and managing branches.
-- Collaborating through Pull Requests.
-- Maintaining project version history.
-
-## Contributors
-
-- Sanskar Mali
